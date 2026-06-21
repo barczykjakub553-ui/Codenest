@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #root {
+    height: 100%;
+    margin: 0;
+  }
+  body {
+    @apply bg-cera-base text-cera-text font-sans antialiased;
+    overflow: hidden;
+  }
+  ::selection {
+    background: #5C5040;
+    color: #F0E8DA;
+  }
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #3D352A;
+    border-radius: 5px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #4A4135;
+  }
+}
+
+@layer components {
+  .caret-blink {
+    animation: caret-blink 1s steps(2) infinite;
+  }
+}
+
+@keyframes caret-blink {
+  50% { opacity: 0; }
+}
